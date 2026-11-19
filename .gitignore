@@ -219,11 +219,26 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Project Data & Artifacts
+
+# Ignore original dataset
 data/*.csv
 data/raw/*.csv
+
+# Allow only the four shared processed CSV files
 data/processed/*.csv
+!data/processed/X_train.csv
+!data/processed/X_test.csv
+!data/processed/y_train.csv
+!data/processed/y_test.csv
+
+# Keep folder placeholders
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+
+# Ignore trained models
 models/*.pkl
 models/*.joblib
+
+# macOS system files
+.DS_Store
 
