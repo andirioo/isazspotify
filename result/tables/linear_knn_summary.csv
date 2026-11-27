@@ -1,0 +1,8 @@
+Model,Configuration,MAE,RMSE,R2
+Linear Regression,Default,16.7022,20.181,0.0245
+Ridge,alpha = 0.01,16.7022,20.181,0.0245
+Lasso,alpha = 0.001,16.7024,20.181,0.0245
+KNN,K = 5 (distance),14.971,20.0011,0.0418
+KNN,K = 10 (distance),14.4594,19.2196,0.1153
+KNN,K = 20 (distance),14.1859,18.7476,0.1582
+KNN,K = 50 (distance),13.9385,18.3274,0.1955
