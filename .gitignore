@@ -230,6 +230,7 @@ data/processed/*.csv
 !data/processed/X_test.csv
 !data/processed/y_train.csv
 !data/processed/y_test.csv
+!data/processed/test_metadata.csv
 
 # Keep folder placeholders
 !data/raw/.gitkeep
