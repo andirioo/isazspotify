@@ -1,0 +1,3 @@
+Model,Configuration,MAE,RMSE,R2
+Decision Tree,max_depth=10,15.8543,19.7654,0.0643
+Random Forest,"n_estimators=200, max_depth=None",13.898,18.0519,0.2195
