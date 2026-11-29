@@ -1,0 +1,6 @@
+Model,Rows Match,Columns Valid,Actual Match,No Missing,Finite Values,Test Index,Track ID,Status
+Linear Regression,True,True,True,True,True,Not provided,Not provided,PASS
+KNN Regressor,True,True,True,True,True,Not provided,Not provided,PASS
+Decision Tree,True,True,True,True,True,PASS,PASS,PASS
+Random Forest,True,True,True,True,True,PASS,PASS,PASS
+MLP Regressor,True,True,True,True,True,PASS,PASS,PASS
